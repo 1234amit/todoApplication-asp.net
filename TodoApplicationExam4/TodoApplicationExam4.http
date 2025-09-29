@@ -1,0 +1,6 @@
+@TodoApplicationExam4_HostAddress = http://localhost:5187
+
+GET {{TodoApplicationExam4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
